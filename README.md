@@ -27,7 +27,7 @@ neurais convolucionais na classificação de imagens endoscópicas.
 - Maior dificuldade em classes visualmente semelhantes
 
 ## 📁 Estrutura do repositório
-- `kvasir-v2-ajustes.ipynb` → notebook principal do experimento
+- `kvasir_v2.ipynb` → notebook principal do experimento
 - `README.md` → documentação do projeto
 
 ## 📚 Referências
